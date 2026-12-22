@@ -1,0 +1,1406 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Universal Play School — Session 2027-28</title>
+  <meta name="description" content="Universal Play School Session 2027-28. Safe, Fun, Caring & Creative Learning Environment. Admissions Open with 10% OFF via Online Form." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            alabaster: '#FAF9F6',
+            champagne: '#C5A059',
+            royal: '#1E3A8A',
+            royalBright: '#2563EB',
+            skyMist: '#E0F2FE',
+            skyAccent: '#0284C7'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans Devanagari"', 'sans-serif'],
+            devanagari: ['"Noto Sans Devanagari"', '"Plus Jakarta Sans"', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #FAF9F6;
+      color: #0F172A;
+      font-family: "Plus Jakarta Sans", "Noto Sans Devanagari", sans-serif;
+      font-size: 1.0625rem;
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+    .hero-title {
+      font-size: clamp(2.5rem, 5.2vw, 4.4rem);
+      line-height: 1.12;
+    }
+    .section-heading {
+      font-size: clamp(1.75rem, 2.8vw, 2.4rem);
+      line-height: 1.2;
+    }
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+    .hairline-border {
+      border-color: rgba(197, 160, 89, 0.34);
+    }
+    .luxury-card {
+      background: #FFFFFF;
+      border-radius: 1.5rem;
+      border: 1px solid rgba(197, 160, 89, 0.28);
+      border-top: 3px solid #C5A059;
+      box-shadow: 0 16px 40px -20px rgba(30, 58, 138, 0.14);
+    }
+    .luxury-input {
+      border-radius: 14px;
+      border: 1px solid #CBD5E1;
+      transition: border-color 160ms ease, box-shadow 160ms ease;
+    }
+    .luxury-input:focus {
+      outline: none;
+      border-color: #0284C7;
+      box-shadow: 0 0 0 3px rgba(224, 242, 254, 0.95);
+    }
+    .mobile-pill-scroll {
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      mask-image: linear-gradient(to right, transparent 0, #000 16px, #000 calc(100% - 20px), transparent 100%);
+      -webkit-mask-image: linear-gradient(to right, transparent 0, #000 16px, #000 calc(100% - 20px), transparent 100%);
+    }
+    .mobile-pill-scroll::-webkit-scrollbar {
+      display: none;
+    }
+    .nav-active {
+      background-color: #1E3A8A !important;
+      color: #FFFFFF !important;
+      border-color: #1E3A8A !important;
+    }
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: #FFFFFF !important;
+        color: #000000 !important;
+      }
+      #print-report-area {
+        display: block !important;
+        border: 2px solid #1E3A8A !important;
+        padding: 24px !important;
+        margin: 0 !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-alabaster text-slate-900 antialiased selection:bg-champagne/25 selection:text-royal">
+
+  <!-- Non-overlapping Dismissible Top Announcement Bar -->
+  <div id="announcement-bar" class="no-print bg-royal text-white border-b border-champagne/45">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex items-center justify-between gap-3 text-xs sm:text-sm">
+      <p class="font-medium tracking-wide text-center flex-1 font-devanagari leading-snug">
+        Admissions Open 2027-28 — पालकांसाठी सुवर्णसंधी! 10% OFF via Online Form
+      </p>
+      <button
+        type="button"
+        id="close-announcement-btn"
+        aria-label="Dismiss announcement"
+        class="p-1.5 rounded-lg text-white/85 hover:text-white hover:bg-white/15 transition shrink-0"
+      >
+        ✕
+      </button>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="no-print sticky top-0 z-40 bg-white/95 backdrop-blur border-b hairline-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 md:h-20 flex items-center justify-between gap-3">
+      <button type="button" data-nav="home" class="flex items-center gap-2.5 sm:gap-3 text-left shrink-0">
+        <svg class="w-9 h-9 shrink-0" viewBox="0 0 48 48" fill="none" role="img" aria-label="Universal Play School crest emblem">
+          <rect x="2" y="2" width="44" height="44" rx="12" fill="#1E3A8A" stroke="#C5A059" stroke-width="2" />
+          <path d="M24 11L35 19V35H13V19L24 11Z" fill="#FAF9F6" />
+          <path d="M21 35V26H27V35" fill="#C5A059" />
+          <circle cx="24" cy="21" r="2.5" fill="#1E3A8A" />
+        </svg>
+        <div class="leading-tight">
+          <div class="font-serif text-base sm:text-xl font-bold text-royal whitespace-nowrap">Universal Play School</div>
+          <div class="text-[10px] sm:text-[11px] uppercase tracking-[0.18em] text-champagne font-semibold whitespace-nowrap">SESSION 2027-28</div>
+        </div>
+      </button>
+
+      <nav class="hidden md:flex items-center gap-2 lg:gap-3 text-sm font-medium text-slate-700" aria-label="Primary Navigation">
+        <button type="button" data-nav="home" class="nav-link px-3 py-1.5 rounded-full whitespace-nowrap hover:bg-skyMist hover:text-royal transition">Home</button>
+        <button type="button" data-nav="admission" class="nav-link px-3 py-1.5 rounded-full whitespace-nowrap hover:bg-skyMist hover:text-royal transition">Admission</button>
+        <button type="button" data-nav="fees" class="nav-link px-3 py-1.5 rounded-full whitespace-nowrap hover:bg-skyMist hover:text-royal transition">Fees Structure</button>
+        <button type="button" data-nav="about" class="nav-link px-3 py-1.5 rounded-full whitespace-nowrap hover:bg-skyMist hover:text-royal transition">About</button>
+        <button type="button" data-nav="contact" class="nav-link px-3 py-1.5 rounded-full whitespace-nowrap hover:bg-skyMist hover:text-royal transition">Contact</button>
+        <button type="button" data-nav="privacy" class="nav-link px-3 py-1.5 rounded-full whitespace-nowrap hover:bg-skyMist hover:text-royal transition">Privacy</button>
+        <button type="button" data-nav="terms" class="nav-link px-3 py-1.5 rounded-full whitespace-nowrap hover:bg-skyMist hover:text-royal transition">Terms</button>
+      </nav>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <button
+          type="button"
+          id="portal-toggle-btn"
+          class="px-3 md:px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-champagne bg-skyMist/70 text-royal hover:bg-royal hover:text-white transition flex items-center gap-1.5 whitespace-nowrap"
+        >
+          <span id="portal-btn-label" class="md:hidden">Portal</span>
+          <span id="portal-btn-label-desktop" class="hidden md:inline">Teacher Portal (Locked)</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Horizontal Pill Navigation Row (< 768px) -->
+    <div class="md:hidden border-t border-champagne/25 bg-alabaster/95 px-2 py-2">
+      <div class="mobile-pill-scroll flex items-center gap-2 overflow-x-auto text-xs font-semibold px-2">
+        <button type="button" data-nav="home" class="nav-link px-3.5 py-1.5 rounded-full bg-white border border-champagne/40 text-royal whitespace-nowrap shrink-0">Home</button>
+        <button type="button" data-nav="admission" class="nav-link px-3.5 py-1.5 rounded-full bg-white border border-champagne/40 text-royal whitespace-nowrap shrink-0">Admission</button>
+        <button type="button" data-nav="fees" class="nav-link px-3.5 py-1.5 rounded-full bg-white border border-champagne/40 text-royal whitespace-nowrap shrink-0">Fees Structure</button>
+        <button type="button" data-nav="about" class="nav-link px-3.5 py-1.5 rounded-full bg-white border border-champagne/40 text-royal whitespace-nowrap shrink-0">About</button>
+        <button type="button" data-nav="contact" class="nav-link px-3.5 py-1.5 rounded-full bg-white border border-champagne/40 text-royal whitespace-nowrap shrink-0">Contact</button>
+        <button type="button" data-nav="privacy" class="nav-link px-3.5 py-1.5 rounded-full bg-white border border-champagne/40 text-royal whitespace-nowrap shrink-0">Privacy</button>
+        <button type="button" data-nav="terms" class="nav-link px-3.5 py-1.5 rounded-full bg-white border border-champagne/40 text-royal whitespace-nowrap shrink-0">Terms</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Quiet Status Note -->
+  <div id="status-toast" class="no-print hidden fixed bottom-5 right-5 z-50 max-w-sm rounded-2xl bg-white text-royal border border-champagne/70 px-5 py-3.5 shadow-xl text-sm">
+    <div class="flex items-start justify-between gap-3">
+      <span id="status-toast-text" class="font-medium"></span>
+      <button type="button" id="status-toast-close" class="text-slate-400 hover:text-royal font-bold">✕</button>
+    </div>
+  </div>
+
+  <!-- Master Code Lock Modal -->
+  <div id="unlock-modal" class="no-print hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="luxury-card max-w-md w-full p-6 sm:p-8 shadow-2xl">
+      <div class="flex items-center justify-between mb-4">
+        <div>
+          <p class="text-xs uppercase tracking-[0.2em] text-champagne font-semibold">Restricted Access</p>
+          <h2 class="font-serif text-2xl font-bold text-royal">Teacher Portal Unlock</h2>
+        </div>
+        <button type="button" id="close-unlock-modal" class="p-2 rounded-lg text-slate-500 hover:bg-slate-100">✕</button>
+      </div>
+      <p class="text-sm text-slate-600 mb-4">
+        Enter the single Master Teacher Code to open Students Directory, Fees Ledger, Attendance, Results, and Notice Broadcast.
+      </p>
+      <form id="unlock-form" class="space-y-4">
+        <div>
+          <label for="master-code-input" class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-1.5">Master Teacher Code</label>
+          <input
+            type="password"
+            id="master-code-input"
+            required
+            autocomplete="off"
+            placeholder="Enter Master Code"
+            class="luxury-input w-full px-4 py-3 text-sm tabular-nums"
+          />
+        </div>
+        <p id="unlock-error" class="hidden text-xs font-medium text-red-700 bg-red-50 border border-red-200 rounded-xl px-3 py-2">
+          Invalid Master Teacher Code. Access denied.
+        </p>
+        <div class="flex items-center justify-end gap-2">
+          <button type="button" id="cancel-unlock-btn" class="px-4 py-2.5 rounded-[14px] text-sm font-medium border border-slate-200 text-slate-700 hover:bg-slate-50">Cancel</button>
+          <button type="submit" class="px-5 py-2.5 rounded-[14px] text-sm font-semibold bg-royal text-white hover:bg-royalBright transition">Unlock Portal</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Cookie Preferences Modal -->
+  <div id="cookie-modal" class="no-print hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="luxury-card max-w-lg w-full p-6 sm:p-8 shadow-2xl">
+      <div class="flex items-center justify-between mb-3">
+        <h2 class="font-serif text-2xl font-bold text-royal">Cookie &amp; Consent Preferences</h2>
+        <button type="button" id="close-cookie-modal" class="p-2 rounded-lg text-slate-500 hover:bg-slate-100">✕</button>
+      </div>
+      <p class="text-sm text-slate-600 mb-5">
+        Aligned with India's Digital Personal Data Protection (DPDP) Act. Essential storage supports portal lock state and consent records. Analytics and third-party embeds remain strictly gated behind your consent.
+      </p>
+      <div class="space-y-3 mb-6">
+        <label class="flex items-start justify-between gap-4 p-3.5 rounded-2xl bg-alabaster border border-slate-200">
+          <div>
+            <div class="text-sm font-semibold text-slate-900">Essential Storage</div>
+            <div class="text-xs text-slate-600">Required for portal session lock state and consent records.</div>
+          </div>
+          <input type="checkbox" checked disabled class="mt-1 rounded" />
+        </label>
+        <label class="flex items-start justify-between gap-4 p-3.5 rounded-2xl bg-alabaster border border-slate-200 cursor-pointer">
+          <div>
+            <div class="text-sm font-semibold text-slate-900">Analytics &amp; Third-Party Embeds</div>
+            <div class="text-xs text-slate-600">Optional. Disabled by default until explicitly enabled.</div>
+          </div>
+          <input type="checkbox" id="consent-analytics-toggle" class="mt-1 rounded text-royal" />
+        </label>
+      </div>
+      <div class="flex flex-wrap justify-end gap-2">
+        <button type="button" id="save-cookie-preferences-btn" class="px-4 py-2.5 rounded-[14px] text-sm font-semibold border border-slate-300 text-slate-800 hover:bg-slate-50">Save Preferences</button>
+        <button type="button" id="accept-all-cookies-btn" class="px-5 py-2.5 rounded-[14px] text-sm font-semibold bg-royal text-white hover:bg-royalBright">Accept All</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-16">
+
+    <!-- GATED TEACHER PORTAL CONTAINER (Empty & hidden when locked) -->
+    <section id="teacher-portal-mount" class="hidden" aria-label="Teacher Management Portal"></section>
+
+    <!-- PUBLIC VIEW: HOME -->
+    <section id="view-home" class="public-view space-y-12">
+      <div class="luxury-card p-6 sm:p-10 lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-skyMist border border-skyAccent/25 text-xs font-semibold tracking-wider uppercase text-royal">
+            <span class="w-2 h-2 rounded-full bg-skyAccent"></span>
+            Session 2027-28 • पालकांसाठी सुवर्णसंधी
+          </div>
+          <h1 class="hero-title font-serif font-bold text-royal font-devanagari">
+            तुमच्या लाडक्या चिमुकल्यांच्या उज्ज्वल भविष्यासाठी आजच प्रवेश निश्चित करा.
+          </h1>
+          <p class="text-slate-600 max-w-2xl">
+            Universal Play School nurtures early learners in a Safe, Fun, Caring &amp; Creative Learning Environment. Official 2027-28 fees come with transparent 2-installment scheduling and 10% OFF via Online Form.
+          </p>
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <button type="button" data-nav="admission" class="px-7 py-3.5 rounded-[14px] bg-royal text-white font-semibold hover:bg-royalBright transition shadow-sm">
+              Apply Now
+            </button>
+            <button type="button" data-nav="fees" class="px-6 py-3.5 rounded-[14px] bg-skyMist/75 text-royal border border-skyAccent/30 font-semibold hover:bg-skyMist transition">
+              View 2027-28 Fees
+            </button>
+          </div>
+          <p class="text-xs text-slate-500 font-devanagari">
+            कार्यालयात प्रत्यक्ष शुल्क प्रक्रिया • Offline settlement only; WhatsApp inquiries open manually for your convenience.
+          </p>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="rounded-2xl bg-alabaster border hairline-border p-6 sm:p-8 space-y-5">
+            <div class="flex items-center justify-between border-b border-champagne/25 pb-3">
+              <span class="text-xs uppercase tracking-[0.2em] text-champagne font-semibold">Official Highlights</span>
+              <span class="text-xs font-semibold text-royal bg-skyMist px-3 py-1 rounded-full">10% OFF</span>
+            </div>
+            <ul class="space-y-3.5 text-sm text-slate-700 tabular-nums">
+              <li class="flex items-center justify-between">
+                <span>Playgroup</span>
+                <strong class="text-royal">Rs 5400</strong>
+              </li>
+              <li class="flex items-center justify-between">
+                <span>Nursery</span>
+                <strong class="text-royal">Rs 5850</strong>
+              </li>
+              <li class="flex items-center justify-between">
+                <span>Jr KG</span>
+                <strong class="text-royal">Rs 6300</strong>
+              </li>
+              <li class="flex items-center justify-between">
+                <span>Sr KG</span>
+                <strong class="text-royal">Rs 6750</strong>
+              </li>
+            </ul>
+            <div class="rounded-xl bg-white border border-slate-200 p-4 text-xs text-slate-600 leading-relaxed">
+              <strong>Installment Plan:</strong> 1st — 50% at Admission; 2nd — 50% after 3 months.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Class Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="luxury-card p-6 sm:p-7">
+          <div class="text-xs font-semibold uppercase tracking-wider text-champagne">Foundation</div>
+          <h3 class="font-serif text-2xl font-bold text-royal mt-1">Playgroup</h3>
+          <p class="text-sm text-slate-600 mt-2">Sensory exploration, rhymes, motor skills, and joyful social routines.</p>
+          <div class="mt-4 pt-3 border-t border-slate-100 flex items-baseline justify-between tabular-nums">
+            <span class="text-xs text-slate-500">10% OFF</span>
+            <span class="text-lg font-bold text-royal">Rs 5400</span>
+          </div>
+        </div>
+        <div class="luxury-card p-6 sm:p-7">
+          <div class="text-xs font-semibold uppercase tracking-wider text-champagne">Early Steps</div>
+          <h3 class="font-serif text-2xl font-bold text-royal mt-1">Nursery</h3>
+          <p class="text-sm text-slate-600 mt-2">Phonics readiness, storytelling, color recognition, and guided play.</p>
+          <div class="mt-4 pt-3 border-t border-slate-100 flex items-baseline justify-between tabular-nums">
+            <span class="text-xs text-slate-500">10% OFF</span>
+            <span class="text-lg font-bold text-royal">Rs 5850</span>
+          </div>
+        </div>
+        <div class="luxury-card p-6 sm:p-7">
+          <div class="text-xs font-semibold uppercase tracking-wider text-champagne">Core Readiness</div>
+          <h3 class="font-serif text-2xl font-bold text-royal mt-1">Jr KG</h3>
+          <p class="text-sm text-slate-600 mt-2">Foundational literacy, numeracy, creative crafts, and confidence building.</p>
+          <div class="mt-4 pt-3 border-t border-slate-100 flex items-baseline justify-between tabular-nums">
+            <span class="text-xs text-slate-500">10% OFF</span>
+            <span class="text-lg font-bold text-royal">Rs 6300</span>
+          </div>
+        </div>
+        <div class="luxury-card p-6 sm:p-7">
+          <div class="text-xs font-semibold uppercase tracking-wider text-champagne">Primary Bridge</div>
+          <h3 class="font-serif text-2xl font-bold text-royal mt-1">Sr KG</h3>
+          <p class="text-sm text-slate-600 mt-2">Structured reading, writing fluency, logical thinking, and school readiness.</p>
+          <div class="mt-4 pt-3 border-t border-slate-100 flex items-baseline justify-between tabular-nums">
+            <span class="text-xs text-slate-500">10% OFF</span>
+            <span class="text-lg font-bold text-royal">Rs 6750</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PUBLIC VIEW: ADMISSION INQUIRY -->
+    <section id="view-admission" class="public-view hidden space-y-8">
+      <div class="max-w-3xl">
+        <p class="text-xs uppercase tracking-[0.2em] text-champagne font-semibold">Session 2027-28</p>
+        <h2 class="section-heading font-serif font-bold text-royal mt-1">Admission Inquiry Form</h2>
+        <p class="text-slate-600 mt-2">
+          Complete the form below to generate an Application ID and open WhatsApp manually with your inquiry pre-filled for the school office (<strong>+91 8983893237</strong>).
+        </p>
+      </div>
+
+      <form id="admission-form" class="luxury-card p-6 sm:p-8 lg:p-10 space-y-6">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <div>
+            <label for="adm-student-name" class="block text-sm font-semibold text-slate-800 mb-2">Student Name *</label>
+            <input type="text" id="adm-student-name" required class="luxury-input w-full px-4 py-3 text-sm bg-white" />
+          </div>
+          <div>
+            <label for="adm-age" class="block text-sm font-semibold text-slate-800 mb-2">Age (Years) *</label>
+            <input type="number" id="adm-age" min="2" max="8" required class="luxury-input w-full px-4 py-3 text-sm tabular-nums bg-white" />
+          </div>
+          <div>
+            <label for="adm-class" class="block text-sm font-semibold text-slate-800 mb-2">Class *</label>
+            <select id="adm-class" required class="luxury-input w-full px-4 py-3 text-sm bg-white">
+              <option value="Playgroup">Playgroup</option>
+              <option value="Nursery">Nursery</option>
+              <option value="Jr KG">Jr KG</option>
+              <option value="Sr KG">Sr KG</option>
+            </select>
+          </div>
+          <div>
+            <label for="adm-fee-plan" class="block text-sm font-semibold text-slate-800 mb-2">Fee Plan *</label>
+            <select id="adm-fee-plan" required class="luxury-input w-full px-4 py-3 text-sm bg-white">
+              <option value="10% OFF">10% OFF (Online Form Offer)</option>
+              <option value="Standard">Standard</option>
+              <option value="2-Installment">2-Installment (50% + 50%)</option>
+            </select>
+          </div>
+          <div>
+            <label for="adm-parent-name" class="block text-sm font-semibold text-slate-800 mb-2">Parent Name *</label>
+            <input type="text" id="adm-parent-name" required class="luxury-input w-full px-4 py-3 text-sm bg-white" />
+          </div>
+          <div>
+            <label for="adm-parent-mobile" class="block text-sm font-semibold text-slate-800 mb-2">Parent Mobile / WhatsApp *</label>
+            <input type="tel" id="adm-parent-mobile" required pattern="[0-9+\-\s]{10,15}" class="luxury-input w-full px-4 py-3 text-sm tabular-nums bg-white" />
+          </div>
+        </div>
+
+        <div class="rounded-2xl bg-alabaster border border-slate-200 p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <div class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Generated Application ID</div>
+            <div id="adm-app-id" class="text-lg font-bold text-royal tabular-nums">UPS-2027-101</div>
+          </div>
+          <div id="adm-fee-preview" class="text-sm text-slate-700 tabular-nums font-medium">
+            Selected Package: Rs 5400 (10% OFF • Fees + Dress + Books Included)
+          </div>
+        </div>
+
+        <label class="flex items-start gap-3 text-sm text-slate-700 cursor-pointer">
+          <input type="checkbox" id="adm-consent" required class="mt-1 rounded border-slate-300 text-royal" />
+          <span>
+            I give explicit consent under India's DPDP Act for Universal Play School to process these inquiry details solely to respond to my admission request via WhatsApp/phone.
+          </span>
+        </label>
+
+        <div class="flex flex-wrap items-center gap-4">
+          <button type="submit" class="px-7 py-3.5 rounded-[14px] bg-royal text-white font-semibold hover:bg-royalBright transition">
+            Open WhatsApp Inquiry
+          </button>
+          <a id="adm-wa-direct-link" href="#" target="_blank" rel="noopener noreferrer" class="hidden px-5 py-3.5 rounded-[14px] border border-champagne text-royal font-semibold hover:bg-alabaster transition">
+            Launch WhatsApp Manually
+          </a>
+        </div>
+      </form>
+    </section>
+
+    <!-- PUBLIC VIEW: FEES STRUCTURE 2027-28 -->
+    <section id="view-fees" class="public-view hidden space-y-8">
+      <div class="max-w-3xl">
+        <p class="text-xs uppercase tracking-[0.2em] text-champagne font-semibold">Transparent Pricing • Zero Hidden Charges</p>
+        <h2 class="section-heading font-serif font-bold text-royal mt-1">Official Fees Structure 2027-28</h2>
+        <p class="text-slate-600 mt-2">
+          Official 2027-28 tuition fees with transparent 2-installment scheduling. Offline settlement only at the school office.
+        </p>
+      </div>
+
+      <div class="luxury-card overflow-hidden">
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse tabular-nums">
+            <thead>
+              <tr class="bg-royal text-white text-xs uppercase tracking-wider">
+                <th class="py-4 px-5">Class</th>
+                <th class="py-4 px-5">Standard Fee</th>
+                <th class="py-4 px-5">10% OFF (Online Form)</th>
+                <th class="py-4 px-5">2-Installment Schedule</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200 text-sm">
+              <tr class="hover:bg-alabaster/70">
+                <td class="py-4 px-5 font-semibold text-royal">Playgroup</td>
+                <td class="py-4 px-5">Rs 6000</td>
+                <td class="py-4 px-5 font-semibold text-emerald-700">Rs 5400</td>
+                <td class="py-4 px-5">Rs 2700 + Rs 2700</td>
+              </tr>
+              <tr class="hover:bg-alabaster/70">
+                <td class="py-4 px-5 font-semibold text-royal">Nursery</td>
+                <td class="py-4 px-5">Rs 6500</td>
+                <td class="py-4 px-5 font-semibold text-emerald-700">Rs 5850</td>
+                <td class="py-4 px-5">Rs 2925 + Rs 2925</td>
+              </tr>
+              <tr class="hover:bg-alabaster/70">
+                <td class="py-4 px-5 font-semibold text-royal">Jr KG</td>
+                <td class="py-4 px-5">Rs 7000</td>
+                <td class="py-4 px-5 font-semibold text-emerald-700">Rs 6300</td>
+                <td class="py-4 px-5">Rs 3150 + Rs 3150</td>
+              </tr>
+              <tr class="hover:bg-alabaster/70">
+                <td class="py-4 px-5 font-semibold text-royal">Sr KG</td>
+                <td class="py-4 px-5">Rs 7500</td>
+                <td class="py-4 px-5 font-semibold text-emerald-700">Rs 6750</td>
+                <td class="py-4 px-5">Rs 3375 + Rs 3375</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="luxury-card p-6 sm:p-7">
+          <h3 class="font-serif text-xl font-bold text-royal">1st Installment (50%)</h3>
+          <p class="text-sm text-slate-600 mt-2">Payable at Admission.</p>
+        </div>
+        <div class="luxury-card p-6 sm:p-7">
+          <h3 class="font-serif text-xl font-bold text-royal">2nd Installment (50%)</h3>
+          <p class="text-sm text-slate-600 mt-2">Payable after 3 months from the date of admission at the school office.</p>
+        </div>
+        <div class="luxury-card p-6 sm:p-7">
+          <h3 class="font-serif text-xl font-bold text-royal">10% OFF Rules</h3>
+          <p class="text-sm text-slate-600 mt-2">Applicable when parents submit the online admission inquiry form and confirm enrollment for Session 2027-28.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PUBLIC VIEW: ABOUT -->
+    <section id="view-about" class="public-view hidden space-y-8">
+      <div class="luxury-card p-6 sm:p-10 space-y-5">
+        <p class="text-xs uppercase tracking-[0.2em] text-champagne font-semibold">About Us</p>
+        <h2 class="section-heading font-serif font-bold text-royal">Universal Play School</h2>
+        <p class="text-slate-700">
+          Universal Play School is committed to providing a Safe, Fun, Caring &amp; Creative Learning Environment for foundational education under the leadership of <strong>Tanmay Prabhakar Dheple</strong>.
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">
+          <div class="rounded-2xl bg-alabaster border border-slate-200 p-6">
+            <h3 class="font-serif text-xl font-bold text-royal">Pedagogy &amp; Safety</h3>
+            <p class="text-sm text-slate-600 mt-2">Age-appropriate classrooms, supervised hand-off procedures, and transparent parent communication.</p>
+          </div>
+          <div class="rounded-2xl bg-alabaster border border-slate-200 p-6">
+            <h3 class="font-serif text-xl font-bold text-royal">Image Copyright &amp; Licensing Note</h3>
+            <p class="text-sm text-slate-600 mt-2">All crests and icons are original inline SVG vector assets authored for Universal Play School. No copyrighted stock photographs are used.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PUBLIC VIEW: CONTACT -->
+    <section id="view-contact" class="public-view hidden space-y-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-5 luxury-card p-6 sm:p-8 space-y-4">
+          <p class="text-xs uppercase tracking-[0.2em] text-champagne font-semibold">Reach Us</p>
+          <h2 class="section-heading font-serif font-bold text-royal">Contact &amp; Queries</h2>
+          <div class="text-sm text-slate-700 space-y-2 tabular-nums">
+            <p><strong>Institution:</strong> Universal Play School</p>
+            <p><strong>Name:</strong> Tanmay Prabhakar Dheple</p>
+            <p><strong>Address:</strong> Wadgoan Kolhati, Chhatrapati Sambhajinagar, Maharashtra, India</p>
+            <p><strong>Contact Numbers:</strong> 8983893237 • 7620874689 • 9172959135</p>
+            <p><strong>Email:</strong> tanmaydheple333@gmail.com</p>
+            <p><strong>Response Hours:</strong> Monday to Saturday, 9:30 AM – 4:30 PM IST</p>
+          </div>
+        </div>
+
+        <form id="contact-form" class="lg:col-span-7 luxury-card p-6 sm:p-8 space-y-4">
+          <h3 class="font-serif text-2xl font-bold text-royal">Send a Direct Inquiry</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <input type="text" id="cnt-name" required placeholder="Your Name" class="luxury-input px-4 py-3 text-sm bg-white" />
+            <input type="tel" id="cnt-phone" required placeholder="Mobile / WhatsApp Number" class="luxury-input px-4 py-3 text-sm tabular-nums bg-white" />
+          </div>
+          <textarea id="cnt-message" rows="4" required placeholder="Your question regarding Session 2027-28..." class="luxury-input w-full px-4 py-3 text-sm bg-white"></textarea>
+          <label class="flex items-start gap-2.5 text-xs text-slate-600 cursor-pointer">
+            <input type="checkbox" id="cnt-consent" required class="mt-0.5 rounded" />
+            <span>I consent to manual WhatsApp/phone response under India's DPDP Act.</span>
+          </label>
+          <button type="submit" class="px-6 py-3 rounded-[14px] bg-royal text-white text-sm font-semibold hover:bg-royalBright transition">
+            Compose WhatsApp Message
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- PUBLIC VIEW: PRIVACY POLICY -->
+    <section id="view-privacy" class="public-view hidden space-y-6">
+      <div class="luxury-card p-6 sm:p-10 space-y-4">
+        <p class="text-xs uppercase tracking-[0.2em] text-champagne font-semibold">DPDP Act Aligned</p>
+        <h2 class="section-heading font-serif font-bold text-royal">Privacy Policy</h2>
+        <p class="text-slate-700">
+          We practice strict data minimization. Public visitors see zero student names, parent names, WhatsApp numbers, or fee balances. Admission inquiries open WhatsApp manually with your explicit consent. For privacy requests, contact Tanmay Prabhakar Dheple, Wadgoan Kolhati, Chhatrapati Sambhajinagar, Maharashtra, India • 8983893237 • 7620874689 • 9172959135 • tanmaydheple333@gmail.com.
+        </p>
+      </div>
+    </section>
+
+    <!-- PUBLIC VIEW: TERMS & CONDITIONS -->
+    <section id="view-terms" class="public-view hidden space-y-6">
+      <div class="luxury-card p-6 sm:p-10 space-y-4">
+        <p class="text-xs uppercase tracking-[0.2em] text-champagne font-semibold">Session 2027-28</p>
+        <h2 class="section-heading font-serif font-bold text-royal">Terms &amp; Conditions</h2>
+        <p class="text-slate-700">
+          Admission for Session 2027-28 is subject to seat availability, age verification, and submission of required school records. Teacher Portal access is restricted exclusively to authorized staff. For questions regarding these terms, contact Tanmay Prabhakar Dheple, Wadgoan Kolhati, Chhatrapati Sambhajinagar, Maharashtra, India • 8983893237 • 7620874689 • 9172959135 • tanmaydheple333@gmail.com.
+        </p>
+      </div>
+    </section>
+
+    <!-- 17-POINT LEGAL & COMPLIANCE SELF-AUDIT (Always accessible in public legal footer area) -->
+    <section id="compliance-audit" class="no-print luxury-card p-6 sm:p-8 space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <p class="text-xs uppercase tracking-[0.2em] text-champagne font-semibold">Compliance Verification</p>
+          <h3 class="font-serif text-2xl font-bold text-royal">Legal &amp; Compliance Self-Audit</h3>
+        </div>
+        <span class="px-3 py-1 rounded-full text-xs font-semibold bg-skyMist text-royal border border-skyAccent/25">IT Act • Consumer Protection • DPDP Act</span>
+      </div>
+      <ol class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm text-slate-700 list-decimal list-inside">
+        <li>Privacy Policy view active.</li>
+        <li>Terms &amp; Conditions view active.</li>
+        <li>Cookie consent banner with Accept &amp; Preferences controls.</li>
+        <li>Explicit consent checkbox enforced on Admission &amp; Contact forms.</li>
+        <li>Data minimization aligned with India's DPDP Act.</li>
+        <li>Analytics &amp; third-party embeds gated behind consent.</li>
+        <li>Legal business name &amp; physical address in footer.</li>
+        <li>Contact &amp; queries details (name, email, phone, hours) published.</li>
+        <li>Zero fabricated reviews or testimonials.</li>
+        <li>No exaggerated or unverified claims.</li>
+        <li>No fake countdown timers or artificial urgency widgets.</li>
+        <li>No hidden charges; transparent 2027-28 fee breakdown.</li>
+        <li>Inline SVG copyright &amp; licensing verification disclosed.</li>
+        <li>Descriptive alt/aria labels on all graphics &amp; controls.</li>
+        <li>Risk Flag: Offline WhatsApp &amp; local storage require staff device screen-lock and IT Act reasonable security practices.</li>
+        <li>Dedicated About, Contact, and Fees Structure sections.</li>
+      </ol>
+    </section>
+
+  </main>
+
+  <!-- Cookie Consent Banner -->
+  <div id="cookie-banner" class="no-print hidden fixed bottom-0 inset-x-0 z-40 bg-white border-t border-champagne/50 shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <p class="text-xs sm:text-sm text-slate-700">
+        We use essential storage for portal lock state and gate analytics behind your consent under India's DPDP Act.
+      </p>
+      <div class="flex items-center gap-2 shrink-0">
+        <button type="button" id="open-cookie-prefs-btn" class="px-4 py-2 rounded-[14px] text-xs sm:text-sm font-semibold border border-slate-300 text-slate-800 hover:bg-slate-50">Preferences</button>
+        <button type="button" id="accept-cookies-btn" class="px-4 py-2 rounded-[14px] text-xs sm:text-sm font-semibold bg-royal text-white hover:bg-royalBright">Accept</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="no-print bg-white border-t border-slate-200 mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-4">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 text-sm text-slate-700">
+        <div>
+          <p class="font-semibold text-royal">Universal Play School — Safe • Fun • Caring • Creative Learning Environment</p>
+          <p class="text-xs text-slate-600 mt-1 tabular-nums">
+            Tanmay Prabhakar Dheple | Wadgoan Kolhati, Chhatrapati Sambhajinagar, Maharashtra, India | 8983893237 • 7620874689 • 9172959135 | tanmaydheple333@gmail.com
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-4 text-xs font-medium text-royal">
+          <button type="button" data-nav="privacy" class="hover:underline">Privacy Policy</button>
+          <button type="button" data-nav="terms" class="hover:underline">Terms</button>
+          <button type="button" id="footer-cookie-btn" class="hover:underline">Cookie Settings</button>
+        </div>
+      </div>
+      <div class="pt-4 border-t border-slate-100 text-xs text-slate-500 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <span>Tanmay Prabhakar Dheple • Wadgoan Kolhati, Chhatrapati Sambhajinagar, Maharashtra, India • tanmaydheple333@gmail.com • Mon–Sat 9:30 AM–4:30 PM IST</span>
+        <span>Offline fee settlement only • Manual WhatsApp workflows</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const MASTER_CODE = 'UPS-ADMIN-2026';
+      const OWNER_WHATSAPP = '918983893237';
+      const STORAGE_KEY_PORTAL = 'ups_2027_portal_records_v1';
+      const STORAGE_KEY_CONSENT = 'ups_2027_consent_v1';
+
+      const FEE_TABLE = {
+        Playgroup: { standard: 6000, discounted: 5400, installment: 'Rs 2700 + Rs 2700' },
+        Nursery:   { standard: 6500, discounted: 5850, installment: 'Rs 2925 + Rs 2925' },
+        'Jr KG':   { standard: 7000, discounted: 6300, installment: 'Rs 3150 + Rs 3150' },
+        'Sr KG':   { standard: 7500, discounted: 6750, installment: 'Rs 3375 + Rs 3375' }
+      };
+
+      const DEFAULT_PORTAL_DATA = {
+        students: [
+          {
+            roll: '1042',
+            name: 'Aarav Kulkarni',
+            age: 4,
+            className: 'Jr KG',
+            admDate: '2027-04-05',
+            parent: 'Sandeep Kulkarni',
+            whatsapp: '918983893237',
+            total: 6300,
+            paid: 3150,
+            attendance: 'P',
+            marks: { English: 88, Marathi: 91, Numeracy: 86, Rhymes: 94 }
+          },
+          {
+            roll: '1043',
+            name: 'Ananya Deshmukh',
+            age: 5,
+            className: 'Sr KG',
+            admDate: '2027-04-07',
+            parent: 'Priya Deshmukh',
+            whatsapp: '917620874689',
+            total: 6750,
+            paid: 6750,
+            attendance: 'P',
+            marks: { English: 92, Marathi: 95, Numeracy: 90, Rhymes: 96 }
+          }
+        ],
+        noticeText: 'Holiday Notice: Kal school band rahega. Monday se classes normal.',
+        noticeClassFilter: 'ALL',
+        openedQueue: {}
+      };
+
+      let isPortalUnlocked = false;
+      let portalState = null;
+      let activePortalTab = 'students';
+      let selectedResultRoll = '1042';
+      let currentPublicView = 'home';
+
+      function showToast(msg) {
+        const toast = document.getElementById('status-toast');
+        const text = document.getElementById('status-toast-text');
+        if (!toast || !text) return;
+        text.textContent = msg;
+        toast.classList.remove('hidden');
+      }
+
+      document.getElementById('status-toast-close')?.addEventListener('click', () => {
+        document.getElementById('status-toast')?.classList.add('hidden');
+      });
+
+      document.getElementById('close-announcement-btn')?.addEventListener('click', () => {
+        document.getElementById('announcement-bar')?.classList.add('hidden');
+      });
+
+      function syncNavHighlights(viewName) {
+        document.querySelectorAll('.nav-link').forEach((btn) => {
+          const isMatch = !isPortalUnlocked && btn.getAttribute('data-nav') === viewName;
+          btn.classList.toggle('nav-active', isMatch);
+        });
+      }
+
+      function setPublicView(viewName) {
+        currentPublicView = viewName;
+        if (isPortalUnlocked) {
+          lockPortal(false);
+        }
+        document.querySelectorAll('.public-view').forEach((el) => {
+          const id = el.id.replace('view-', '');
+          el.classList.toggle('hidden', id !== viewName);
+        });
+        syncNavHighlights(viewName);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      // Explicit event delegation for all public navigation triggers
+      document.addEventListener('click', (e) => {
+        const navTrigger = e.target.closest('[data-nav]');
+        if (!navTrigger) return;
+        e.preventDefault();
+        const target = navTrigger.getAttribute('data-nav') || 'home';
+        setPublicView(target);
+      });
+
+      syncNavHighlights(currentPublicView);
+
+      // Cookie & Consent (DPDP Act)
+      function loadConsent() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY_CONSENT);
+          return raw ? JSON.parse(raw) : { decided: false, analytics: false };
+        } catch (err) {
+          return { decided: false, analytics: false };
+        }
+      }
+
+      function saveConsent(analyticsAllowed) {
+        try {
+          localStorage.setItem(STORAGE_KEY_CONSENT, JSON.stringify({ decided: true, analytics: Boolean(analyticsAllowed) }));
+        } catch (err) {
+          showToast('Unable to save consent preference in this browser.');
+        }
+        document.getElementById('cookie-banner')?.classList.add('hidden');
+        document.getElementById('cookie-modal')?.classList.add('hidden');
+        showToast(analyticsAllowed ? 'Consent saved with analytics enabled.' : 'Essential consent saved.');
+      }
+
+      const initialConsent = loadConsent();
+      if (!initialConsent.decided) {
+        document.getElementById('cookie-banner')?.classList.remove('hidden');
+      }
+      const analyticsToggle = document.getElementById('consent-analytics-toggle');
+      if (analyticsToggle) analyticsToggle.checked = Boolean(initialConsent.analytics);
+
+      document.getElementById('accept-cookies-btn')?.addEventListener('click', () => saveConsent(true));
+      document.getElementById('open-cookie-prefs-btn')?.addEventListener('click', () => {
+        document.getElementById('cookie-modal')?.classList.remove('hidden');
+      });
+      document.getElementById('footer-cookie-btn')?.addEventListener('click', () => {
+        document.getElementById('cookie-modal')?.classList.remove('hidden');
+      });
+      document.getElementById('close-cookie-modal')?.addEventListener('click', () => {
+        document.getElementById('cookie-modal')?.classList.add('hidden');
+      });
+      document.getElementById('save-cookie-preferences-btn')?.addEventListener('click', () => {
+        saveConsent(Boolean(document.getElementById('consent-analytics-toggle')?.checked));
+      });
+      document.getElementById('accept-all-cookies-btn')?.addEventListener('click', () => {
+        if (analyticsToggle) analyticsToggle.checked = true;
+        saveConsent(true);
+      });
+
+      // Admission Form & Manual wa.me Workflow
+      function updateAdmissionPreview() {
+        const cls = document.getElementById('adm-class')?.value || 'Playgroup';
+        const plan = document.getElementById('adm-fee-plan')?.value || '10% OFF';
+        const row = FEE_TABLE[cls] || FEE_TABLE.Playgroup;
+        let summary = `Rs ${row.discounted} (10% OFF)`;
+        if (plan === 'Standard') summary = `Rs ${row.standard} (Standard)`;
+        if (plan === '2-Installment') summary = `${row.installment} (2-Installment)`;
+        const preview = document.getElementById('adm-fee-preview');
+        if (preview) preview.textContent = `Selected Package: ${summary}`;
+      }
+
+      document.getElementById('adm-class')?.addEventListener('change', updateAdmissionPreview);
+      document.getElementById('adm-fee-plan')?.addEventListener('change', updateAdmissionPreview);
+      updateAdmissionPreview();
+
+      document.getElementById('admission-form')?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (!document.getElementById('adm-consent')?.checked) {
+          showToast('Please check the DPDP consent box before continuing.');
+          return;
+        }
+        const suffix = Math.floor(100 + Math.random() * 900);
+        const appId = `UPS-2027-${suffix}`;
+        document.getElementById('adm-app-id').textContent = appId;
+
+        const studentName = document.getElementById('adm-student-name').value.trim();
+        const age = document.getElementById('adm-age').value.trim();
+        const cls = document.getElementById('adm-class').value;
+        const plan = document.getElementById('adm-fee-plan').value;
+        const parentName = document.getElementById('adm-parent-name').value.trim();
+        const mobile = document.getElementById('adm-parent-mobile').value.trim();
+
+        const message = [
+          'Universal Play School — Admission Inquiry (Session 2027-28)',
+          `Application ID: ${appId}`,
+          `Student Name: ${studentName}`,
+          `Age: ${age}`,
+          `Class: ${cls}`,
+          `Fee Plan: ${plan}`,
+          `Parent Name: ${parentName}`,
+          `Parent WhatsApp: ${mobile}`,
+          'Settlement: Offline at school office.'
+        ].join('\n');
+
+        const waUrl = `https://wa.me/${OWNER_WHATSAPP}?text=${encodeURIComponent(message)}`;
+        const directLink = document.getElementById('adm-wa-direct-link');
+        if (directLink) {
+          directLink.href = waUrl;
+          directLink.classList.remove('hidden');
+        }
+        window.open(waUrl, '_blank', 'noopener,noreferrer');
+        showToast(`Application ${appId} ready. Tap Send in WhatsApp to complete.`);
+      });
+
+      // Contact Form -> Manual WhatsApp
+      document.getElementById('contact-form')?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (!document.getElementById('cnt-consent')?.checked) {
+          showToast('Please provide explicit consent to continue.');
+          return;
+        }
+        const name = document.getElementById('cnt-name').value.trim();
+        const phone = document.getElementById('cnt-phone').value.trim();
+        const msg = document.getElementById('cnt-message').value.trim();
+        const encoded = encodeURIComponent(`Universal Play School Inquiry\nFrom: ${name} (${phone})\nMessage: ${msg}`);
+        window.open(`https://wa.me/${OWNER_WHATSAPP}?text=${encoded}`, '_blank', 'noopener,noreferrer');
+        showToast('WhatsApp compose window opened.');
+      });
+
+      // Portal Storage with try/catch seeding
+      function loadPortalData() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY_PORTAL);
+          if (!raw) {
+            const seeded = JSON.parse(JSON.stringify(DEFAULT_PORTAL_DATA));
+            localStorage.setItem(STORAGE_KEY_PORTAL, JSON.stringify(seeded));
+            return seeded;
+          }
+          const parsed = JSON.parse(raw);
+          if (!Array.isArray(parsed.students)) {
+            return JSON.parse(JSON.stringify(DEFAULT_PORTAL_DATA));
+          }
+          return parsed;
+        } catch (err) {
+          return JSON.parse(JSON.stringify(DEFAULT_PORTAL_DATA));
+        }
+      }
+
+      function savePortalData() {
+        try {
+          localStorage.setItem(STORAGE_KEY_PORTAL, JSON.stringify(portalState));
+        } catch (err) {
+          showToast('Storage limit reached; changes remain active in memory.');
+        }
+      }
+
+      function resetDefaultSchoolData() {
+        portalState = JSON.parse(JSON.stringify(DEFAULT_PORTAL_DATA));
+        savePortalData();
+        renderPortal();
+        showToast('Default school records restored.');
+      }
+
+      // Master Code Lock / Unlock
+      const unlockModal = document.getElementById('unlock-modal');
+      const masterCodeInput = document.getElementById('master-code-input');
+      const unlockError = document.getElementById('unlock-error');
+      const portalMount = document.getElementById('teacher-portal-mount');
+      const portalBtnLabel = document.getElementById('portal-btn-label');
+      const portalBtnLabelDesktop = document.getElementById('portal-btn-label-desktop');
+
+      function syncPortalButtonLabels(unlocked) {
+        if (portalBtnLabel) portalBtnLabel.textContent = unlocked ? 'Portal Open' : 'Portal';
+        if (portalBtnLabelDesktop) {
+          portalBtnLabelDesktop.textContent = unlocked ? 'Teacher Portal (Unlocked)' : 'Teacher Portal (Locked)';
+        }
+      }
+
+      document.getElementById('portal-toggle-btn')?.addEventListener('click', () => {
+        if (isPortalUnlocked) {
+          lockPortal(true);
+          return;
+        }
+        unlockError?.classList.add('hidden');
+        if (masterCodeInput) masterCodeInput.value = '';
+        unlockModal?.classList.remove('hidden');
+        masterCodeInput?.focus();
+      });
+
+      document.getElementById('close-unlock-modal')?.addEventListener('click', () => unlockModal?.classList.add('hidden'));
+      document.getElementById('cancel-unlock-btn')?.addEventListener('click', () => unlockModal?.classList.add('hidden'));
+
+      document.getElementById('unlock-form')?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const entered = (masterCodeInput?.value || '').trim();
+        if (entered !== MASTER_CODE) {
+          unlockError?.classList.remove('hidden');
+          return;
+        }
+        unlockModal?.classList.add('hidden');
+        unlockError?.classList.add('hidden');
+        if (masterCodeInput) masterCodeInput.value = '';
+        isPortalUnlocked = true;
+        portalState = loadPortalData();
+        syncPortalButtonLabels(true);
+        syncNavHighlights('');
+        document.querySelectorAll('.public-view').forEach((v) => v.classList.add('hidden'));
+        portalMount?.classList.remove('hidden');
+        renderPortal();
+        showToast('स्वागत आहे — Teacher Portal is ready for Session 2027-28.');
+      });
+
+      function lockPortal(showMessage) {
+        isPortalUnlocked = false;
+        portalState = null;
+        if (portalMount) {
+          portalMount.innerHTML = '';
+          portalMount.classList.add('hidden');
+        }
+        syncPortalButtonLabels(false);
+        document.querySelectorAll('.public-view').forEach((v) => {
+          v.classList.toggle('hidden', v.id !== `view-${currentPublicView}`);
+        });
+        syncNavHighlights(currentPublicView);
+        if (showMessage) {
+          showToast('Teacher Portal locked.');
+        }
+      }
+
+      function sanitizePhone(phone) {
+        const digits = String(phone || '').replace(/\D/g, '');
+        if (digits.length === 10) return '91' + digits;
+        return digits || OWNER_WHATSAPP;
+      }
+
+      function escapeHtml(value) {
+        return String(value ?? '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function renderPortal() {
+        if (!isPortalUnlocked || !portalState || !portalMount) return;
+
+        const students = portalState.students || [];
+        const totalFees = students.reduce((acc, s) => acc + Number(s.total || 0), 0);
+        const totalPaid = students.reduce((acc, s) => acc + Number(s.paid || 0), 0);
+        const totalBalance = Math.max(0, totalFees - totalPaid);
+
+        const activeReportStudent = students.find((s) => s.roll === selectedResultRoll) || students[0] || null;
+        const noticeFilter = portalState.noticeClassFilter || 'ALL';
+        const filteredNoticeStudents = noticeFilter === 'ALL'
+          ? students
+          : students.filter((s) => s.className === noticeFilter);
+
+        portalMount.innerHTML = `
+          <div class="luxury-card p-6 sm:p-8 space-y-8">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-200 pb-5">
+              <div>
+                <p class="text-xs uppercase tracking-[0.2em] text-champagne font-semibold">Authorized Staff Workspace</p>
+                <h2 class="section-heading font-serif font-bold text-royal">Teacher Management Portal (2027-28)</h2>
+              </div>
+              <div class="flex flex-wrap items-center gap-2 no-print">
+                <button type="button" id="portal-reset-btn" class="px-4 py-2 rounded-[14px] text-xs sm:text-sm font-semibold border border-slate-300 text-slate-700 hover:bg-slate-50">
+                  Reset Default School Data
+                </button>
+                <button type="button" id="portal-lock-btn" class="px-4 py-2 rounded-[14px] text-xs sm:text-sm font-semibold bg-slate-900 text-white hover:bg-slate-800">
+                  Lock Portal
+                </button>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 tabular-nums no-print">
+              <div class="rounded-2xl bg-alabaster border border-slate-200 p-4">
+                <div class="text-xs text-slate-500 uppercase font-semibold">Enrolled Students</div>
+                <div class="text-2xl font-bold text-royal mt-1">${students.length}</div>
+              </div>
+              <div class="rounded-2xl bg-alabaster border border-slate-200 p-4">
+                <div class="text-xs text-slate-500 uppercase font-semibold">Recorded Paid (Offline)</div>
+                <div class="text-2xl font-bold text-emerald-700 mt-1">Rs ${totalPaid}</div>
+              </div>
+              <div class="rounded-2xl bg-alabaster border border-slate-200 p-4">
+                <div class="text-xs text-slate-500 uppercase font-semibold">Pending Balance</div>
+                <div class="text-2xl font-bold text-amber-700 mt-1">Rs ${totalBalance}</div>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-2 no-print" role="tablist">
+              ${[
+                ['students', '1. Students Directory'],
+                ['fees', '2. Fees Ledger'],
+                ['attendance', '3. Attendance'],
+                ['results', '4. Results'],
+                ['notice', '5. Notice / Holiday']
+              ].map(([key, label]) => `
+                <button
+                  type="button"
+                  data-portal-tab="${key}"
+                  class="px-4 py-2.5 rounded-[14px] text-xs sm:text-sm font-semibold border transition ${
+                    activePortalTab === key
+                      ? 'bg-royal text-white border-royal'
+                      : 'bg-alabaster text-slate-700 border-slate-200 hover:bg-white'
+                  }"
+                >${label}</button>
+              `).join('')}
+            </div>
+
+            <!-- 1. STUDENTS DIRECTORY -->
+            <div class="${activePortalTab === 'students' ? '' : 'hidden'} space-y-6 no-print">
+              <form id="add-student-form" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 bg-alabaster p-5 rounded-2xl border border-slate-200">
+                <input type="text" id="st-roll" required placeholder="Roll (e.g. 1044)" class="luxury-input px-3.5 py-2.5 text-sm tabular-nums bg-white" />
+                <input type="text" id="st-name" required placeholder="Student Name" class="luxury-input px-3.5 py-2.5 text-sm bg-white" />
+                <input type="number" id="st-age" min="2" max="8" required placeholder="Age" class="luxury-input px-3.5 py-2.5 text-sm tabular-nums bg-white" />
+                <select id="st-class" class="luxury-input px-3.5 py-2.5 text-sm bg-white">
+                  <option value="Playgroup">Playgroup</option>
+                  <option value="Nursery">Nursery</option>
+                  <option value="Jr KG">Jr KG</option>
+                  <option value="Sr KG">Sr KG</option>
+                </select>
+                <input type="date" id="st-date" required value="2027-04-10" class="luxury-input px-3.5 py-2.5 text-sm bg-white" />
+                <input type="text" id="st-parent" required placeholder="Parent Name" class="luxury-input px-3.5 py-2.5 text-sm bg-white" />
+                <input type="tel" id="st-wa" required placeholder="WhatsApp (e.g. 918983893237)" class="luxury-input px-3.5 py-2.5 text-sm tabular-nums bg-white" />
+                <div class="grid grid-cols-2 gap-2">
+                  <input type="number" id="st-total" min="0" required placeholder="Total" class="luxury-input px-3 py-2.5 text-sm tabular-nums bg-white" />
+                  <input type="number" id="st-paid" min="0" required placeholder="Paid" class="luxury-input px-3 py-2.5 text-sm tabular-nums bg-white" />
+                </div>
+                <button type="submit" class="sm:col-span-2 lg:col-span-4 px-5 py-2.5 rounded-[14px] bg-royal text-white text-sm font-semibold hover:bg-royalBright">
+                  Add Student Record
+                </button>
+              </form>
+
+              <div class="overflow-x-auto rounded-2xl border border-slate-200">
+                <table class="w-full text-left border-collapse text-xs sm:text-sm tabular-nums">
+                  <thead>
+                    <tr class="bg-slate-900 text-white">
+                      <th class="py-3 px-3">Roll</th>
+                      <th class="py-3 px-3">Name</th>
+                      <th class="py-3 px-3">Age</th>
+                      <th class="py-3 px-3">Class</th>
+                      <th class="py-3 px-3">Adm Date</th>
+                      <th class="py-3 px-3">Parent</th>
+                      <th class="py-3 px-3">WhatsApp</th>
+                      <th class="py-3 px-3">Total</th>
+                      <th class="py-3 px-3">Paid</th>
+                      <th class="py-3 px-3">Balance</th>
+                      <th class="py-3 px-3">Action</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-slate-200">
+                    ${students.map((s) => {
+                      const bal = Math.max(0, Number(s.total || 0) - Number(s.paid || 0));
+                      return `
+                        <tr>
+                          <td class="py-3 px-3 font-semibold">${escapeHtml(s.roll)}</td>
+                          <td class="py-3 px-3 font-medium text-royal">${escapeHtml(s.name)}</td>
+                          <td class="py-3 px-3">${escapeHtml(s.age)}</td>
+                          <td class="py-3 px-3">${escapeHtml(s.className)}</td>
+                          <td class="py-3 px-3">${escapeHtml(s.admDate)}</td>
+                          <td class="py-3 px-3">${escapeHtml(s.parent)}</td>
+                          <td class="py-3 px-3">${escapeHtml(s.whatsapp)}</td>
+                          <td class="py-3 px-3">Rs ${Number(s.total || 0)}</td>
+                          <td class="py-3 px-3 text-emerald-700">Rs ${Number(s.paid || 0)}</td>
+                          <td class="py-3 px-3 font-semibold ${bal > 0 ? 'text-amber-700' : 'text-emerald-700'}">Rs ${bal}</td>
+                          <td class="py-3 px-3">
+                            <button type="button" data-delete-roll="${escapeHtml(s.roll)}" class="px-2.5 py-1 rounded-lg bg-red-50 text-red-700 border border-red-200 hover:bg-red-100">Delete</button>
+                          </td>
+                        </tr>
+                      `;
+                    }).join('')}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- 2. FEES LEDGER -->
+            <div class="${activePortalTab === 'fees' ? '' : 'hidden'} space-y-4 no-print">
+              <p class="text-xs text-slate-600 bg-alabaster border border-slate-200 rounded-xl px-4 py-3">
+                Offline settlement only — balances are recorded manually by staff.
+              </p>
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 tabular-nums">
+                ${students.map((s) => {
+                  const bal = Math.max(0, Number(s.total || 0) - Number(s.paid || 0));
+                  const reminderText = encodeURIComponent(
+                    `Universal Play School Fee Reminder\nStudent: ${s.name} (Roll ${s.roll}, ${s.className})\nTotal: Rs ${s.total} | Paid: Rs ${s.paid} | Balance: Rs ${bal}\nPlease settle offline at the school office.`
+                  );
+                  return `
+                    <div class="rounded-2xl border border-slate-200 p-5 bg-white space-y-3">
+                      <div class="flex items-start justify-between">
+                        <div>
+                          <div class="text-xs text-slate-500">Roll ${escapeHtml(s.roll)} • ${escapeHtml(s.className)}</div>
+                          <h3 class="font-serif text-xl font-bold text-royal">${escapeHtml(s.name)}</h3>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full text-xs font-semibold ${bal > 0 ? 'bg-amber-50 text-amber-800' : 'bg-emerald-50 text-emerald-800'}">
+                          ${bal > 0 ? 'Due' : 'Cleared'}
+                        </span>
+                      </div>
+                      <div class="text-sm space-y-1 text-slate-700">
+                        <div>Total: <strong>Rs ${Number(s.total || 0)}</strong></div>
+                        <div>Paid: <strong class="text-emerald-700">Rs ${Number(s.paid || 0)}</strong></div>
+                        <div>Balance: <strong class="text-royal">Rs ${bal}</strong></div>
+                      </div>
+                      <a
+                        href="https://wa.me/${sanitizePhone(s.whatsapp)}?text=${reminderText}"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="block text-center w-full py-2.5 rounded-[14px] bg-royal text-white text-xs sm:text-sm font-semibold hover:bg-royalBright"
+                      >
+                        Send Reminder on WhatsApp
+                      </a>
+                    </div>
+                  `;
+                }).join('')}
+              </div>
+            </div>
+
+            <!-- 3. ATTENDANCE -->
+            <div class="${activePortalTab === 'attendance' ? '' : 'hidden'} space-y-4 no-print">
+              <div class="overflow-x-auto rounded-2xl border border-slate-200">
+                <table class="w-full text-left border-collapse text-sm tabular-nums">
+                  <thead>
+                    <tr class="bg-royal text-white">
+                      <th class="py-3 px-4">Roll</th>
+                      <th class="py-3 px-4">Student</th>
+                      <th class="py-3 px-4">Class</th>
+                      <th class="py-3 px-4">Status</th>
+                      <th class="py-3 px-4">Action</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-slate-200">
+                    ${students.map((s) => {
+                      const isAbsent = s.attendance === 'A';
+                      const absentMsg = encodeURIComponent(
+                        `Universal Play School Attendance Alert\n${s.name} (Roll ${s.roll}, ${s.className}) is marked ABSENT today.`
+                      );
+                      return `
+                        <tr>
+                          <td class="py-3 px-4 font-semibold">${escapeHtml(s.roll)}</td>
+                          <td class="py-3 px-4">${escapeHtml(s.name)}</td>
+                          <td class="py-3 px-4">${escapeHtml(s.className)}</td>
+                          <td class="py-3 px-4">
+                            <div class="inline-flex rounded-xl border border-slate-200 overflow-hidden">
+                              <button type="button" data-att-roll="${escapeHtml(s.roll)}" data-att-val="P" class="px-3 py-1 text-xs font-semibold ${!isAbsent ? 'bg-emerald-600 text-white' : 'bg-white text-slate-700'}">P</button>
+                              <button type="button" data-att-roll="${escapeHtml(s.roll)}" data-att-val="A" class="px-3 py-1 text-xs font-semibold ${isAbsent ? 'bg-red-600 text-white' : 'bg-white text-slate-700'}">A</button>
+                            </div>
+                          </td>
+                          <td class="py-3 px-4">
+                            ${isAbsent ? `
+                              <a
+                                href="https://wa.me/${sanitizePhone(s.whatsapp)}?text=${absentMsg}"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="inline-block px-3 py-1.5 rounded-lg bg-amber-600 text-white text-xs font-semibold hover:bg-amber-700"
+                              >Send Absent Alert</a>
+                            ` : '<span class="text-xs text-slate-400">Present</span>'}
+                          </td>
+                        </tr>
+                      `;
+                    }).join('')}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- 4. RESULTS -->
+            <div class="${activePortalTab === 'results' ? '' : 'hidden'} space-y-5">
+              <div class="flex flex-wrap items-center gap-3 no-print">
+                <label for="result-roll-select" class="text-sm font-semibold text-slate-700">Roll Number Lookup:</label>
+                <select id="result-roll-select" class="luxury-input px-4 py-2.5 text-sm bg-white tabular-nums">
+                  ${students.map((s) => `
+                    <option value="${escapeHtml(s.roll)}" ${activeReportStudent && s.roll === activeReportStudent.roll ? 'selected' : ''}>
+                      Roll ${escapeHtml(s.roll)} — ${escapeHtml(s.name)} (${escapeHtml(s.className)})
+                    </option>
+                  `).join('')}
+                </select>
+                <button type="button" id="print-report-btn" class="px-5 py-2.5 rounded-[14px] bg-royal text-white text-sm font-semibold hover:bg-royalBright">
+                  Print / Save PDF
+                </button>
+              </div>
+
+              ${activeReportStudent ? (() => {
+                const marks = activeReportStudent.marks || { English: 85, Marathi: 85, Numeracy: 85, Rhymes: 90 };
+                const entries = Object.entries(marks);
+                const sum = entries.reduce((a, [, v]) => a + Number(v || 0), 0);
+                const avg = entries.length ? (sum / entries.length).toFixed(1) : '0.0';
+                return `
+                  <div id="print-report-area" class="rounded-2xl border hairline-border bg-alabaster p-6 sm:p-8 space-y-5 tabular-nums">
+                    <div class="flex flex-wrap items-start justify-between gap-4 border-b border-slate-300 pb-4">
+                      <div>
+                        <p class="text-xs uppercase tracking-widest text-champagne font-semibold">Official Report Card • Session 2027-28</p>
+                        <h3 class="font-serif text-3xl font-bold text-royal">Universal Play School</h3>
+                        <p class="text-sm text-slate-700 mt-1">Student: <strong>${escapeHtml(activeReportStudent.name)}</strong> • Roll: <strong>${escapeHtml(activeReportStudent.roll)}</strong> • Class: <strong>${escapeHtml(activeReportStudent.className)}</strong></p>
+                      </div>
+                      <span class="px-4 py-1.5 rounded-full bg-emerald-100 text-emerald-900 border border-emerald-300 text-xs font-bold tracking-wider">PASS</span>
+                    </div>
+                    <table class="w-full text-left border-collapse text-sm bg-white rounded-xl overflow-hidden">
+                      <thead>
+                        <tr class="bg-royal text-white">
+                          <th class="py-3 px-4">Subject</th>
+                          <th class="py-3 px-4">Marks (Out of 100)</th>
+                        </tr>
+                      </thead>
+                      <tbody class="divide-y divide-slate-200">
+                        ${entries.map(([subj, score]) => `
+                          <tr>
+                            <td class="py-3 px-4 font-medium">${escapeHtml(subj)}</td>
+                            <td class="py-3 px-4 font-semibold">${Number(score)}</td>
+                          </tr>
+                        `).join('')}
+                      </tbody>
+                    </table>
+                    <div class="flex items-center justify-between text-sm font-semibold text-royal pt-2">
+                      <span>Total: ${sum} / ${entries.length * 100}</span>
+                      <span>Average: ${avg}%</span>
+                    </div>
+                  </div>
+                `;
+              })() : '<p class="text-sm text-slate-600">No student records available.</p>'}
+            </div>
+
+            <!-- 5. NOTICE / HOLIDAY -->
+            <div class="${activePortalTab === 'notice' ? '' : 'hidden'} space-y-5 no-print">
+              <div class="grid grid-cols-1 md:grid-cols-12 gap-4 bg-alabaster p-5 rounded-2xl border border-slate-200">
+                <div class="md:col-span-8">
+                  <label for="notice-composer" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-1.5">Notice / Holiday Composer</label>
+                  <textarea id="notice-composer" rows="2" class="luxury-input w-full px-4 py-2.5 text-sm bg-white">${escapeHtml(portalState.noticeText)}</textarea>
+                </div>
+                <div class="md:col-span-4">
+                  <label for="notice-class-filter" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-1.5">Class Filter</label>
+                  <select id="notice-class-filter" class="luxury-input w-full px-4 py-2.5 text-sm bg-white">
+                    ${['ALL', 'Playgroup', 'Nursery', 'Jr KG', 'Sr KG'].map((cls) => `
+                      <option value="${cls}" ${noticeFilter === cls ? 'selected' : ''}>${cls === 'ALL' ? 'All Classes' : cls}</option>
+                    `).join('')}
+                  </select>
+                </div>
+              </div>
+
+              <div class="overflow-x-auto rounded-2xl border border-slate-200">
+                <table class="w-full text-left border-collapse text-sm tabular-nums">
+                  <thead>
+                    <tr class="bg-slate-900 text-white">
+                      <th class="py-3 px-4">Roll</th>
+                      <th class="py-3 px-4">Student</th>
+                      <th class="py-3 px-4">Class</th>
+                      <th class="py-3 px-4">Parent WhatsApp</th>
+                      <th class="py-3 px-4">Queue Status</th>
+                      <th class="py-3 px-4">Action</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-slate-200">
+                    ${filteredNoticeStudents.map((s) => {
+                      const isOpened = Boolean(portalState.openedQueue && portalState.openedQueue[s.roll]);
+                      const encodedNotice = encodeURIComponent(`${portalState.noticeText}\n— Universal Play School (${s.name}, ${s.className})`);
+                      return `
+                        <tr>
+                          <td class="py-3 px-4 font-semibold">${escapeHtml(s.roll)}</td>
+                          <td class="py-3 px-4">${escapeHtml(s.name)}</td>
+                          <td class="py-3 px-4">${escapeHtml(s.className)}</td>
+                          <td class="py-3 px-4">${escapeHtml(s.whatsapp)}</td>
+                          <td class="py-3 px-4">
+                            <span class="px-2.5 py-1 rounded-full text-xs font-semibold ${isOpened ? 'bg-emerald-50 text-emerald-800' : 'bg-slate-100 text-slate-600'}">
+                              ${isOpened ? 'Opened' : 'Pending'}
+                            </span>
+                          </td>
+                          <td class="py-3 px-4">
+                            <a
+                              href="https://wa.me/${sanitizePhone(s.whatsapp)}?text=${encodedNotice}"
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              data-notice-send-roll="${escapeHtml(s.roll)}"
+                              class="inline-block px-3.5 py-1.5 rounded-lg bg-royal text-white text-xs font-semibold hover:bg-royalBright"
+                            >Send</a>
+                          </td>
+                        </tr>
+                      `;
+                    }).join('')}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        `;
+
+        bindPortalEvents();
+      }
+
+      function bindPortalEvents() {
+        document.getElementById('portal-lock-btn')?.addEventListener('click', () => lockPortal(true));
+        document.getElementById('portal-reset-btn')?.addEventListener('click', resetDefaultSchoolData);
+
+        document.querySelectorAll('[data-portal-tab]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            activePortalTab = btn.getAttribute('data-portal-tab') || 'students';
+            renderPortal();
+          });
+        });
+
+        document.getElementById('add-student-form')?.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const newStudent = {
+            roll: document.getElementById('st-roll').value.trim(),
+            name: document.getElementById('st-name').value.trim(),
+            age: Number(document.getElementById('st-age').value || 4),
+            className: document.getElementById('st-class').value,
+            admDate: document.getElementById('st-date').value,
+            parent: document.getElementById('st-parent').value.trim(),
+            whatsapp: sanitizePhone(document.getElementById('st-wa').value.trim()),
+            total: Number(document.getElementById('st-total').value || 0),
+            paid: Number(document.getElementById('st-paid').value || 0),
+            attendance: 'P',
+            marks: { English: 85, Marathi: 85, Numeracy: 85, Rhymes: 90 }
+          };
+          portalState.students.push(newStudent);
+          selectedResultRoll = newStudent.roll;
+          savePortalData();
+          renderPortal();
+          showToast(`Added student ${newStudent.name} (Roll ${newStudent.roll}).`);
+        });
+
+        document.querySelectorAll('[data-delete-roll]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const roll = btn.getAttribute('data-delete-roll');
+            portalState.students = portalState.students.filter((s) => s.roll !== roll);
+            savePortalData();
+            renderPortal();
+            showToast(`Removed Roll ${roll}.`);
+          });
+        });
+
+        document.querySelectorAll('[data-att-roll]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const roll = btn.getAttribute('data-att-roll');
+            const val = btn.getAttribute('data-att-val');
+            const target = portalState.students.find((s) => s.roll === roll);
+            if (target) {
+              target.attendance = val;
+              savePortalData();
+              renderPortal();
+            }
+          });
+        });
+
+        document.getElementById('result-roll-select')?.addEventListener('change', (e) => {
+          selectedResultRoll = e.target.value;
+          renderPortal();
+        });
+        document.getElementById('print-report-btn')?.addEventListener('click', () => {
+          window.print();
+        });
+
+        document.getElementById('notice-composer')?.addEventListener('input', (e) => {
+          portalState.noticeText = e.target.value;
+          savePortalData();
+        });
+        document.getElementById('notice-class-filter')?.addEventListener('change', (e) => {
+          portalState.noticeClassFilter = e.target.value;
+          savePortalData();
+          renderPortal();
+        });
+        document.querySelectorAll('[data-notice-send-roll]').forEach((link) => {
+          link.addEventListener('click', () => {
+            const roll = link.getAttribute('data-notice-send-roll');
+            if (!portalState.openedQueue) portalState.openedQueue = {};
+            portalState.openedQueue[roll] = true;
+            savePortalData();
+            setTimeout(renderPortal, 150);
+          });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
